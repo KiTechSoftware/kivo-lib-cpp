@@ -1,0 +1,10 @@
+{
+  "name": "kivo-cpp",
+  "version-string": "VERSION_PLACEHOLDER",
+  "description": "Native Kivo language library",
+  "license": "Apache-2.0",
+  "dependencies": [
+    {"name": "vcpkg-cmake", "host": true},
+    {"name": "vcpkg-cmake-config", "host": true}
+  ]
+}
