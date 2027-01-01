@@ -1,2 +1,33 @@
-build*/
-/native/
+# CMake and compiler outputs
+/build/
+/build-*/
+/cmake-build-*/
+/out/
+/native/target/
+/CMakeUserPresets.json
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.pdb
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporary checkout used by release qualification
+/.kivo-workspace/
